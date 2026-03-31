@@ -1,0 +1,320 @@
+:root
+{
+    --primary:#4C5866;
+    --second:#85859B;
+    --pink:#7875FE;
+    --bg2:#EBEBEB;
+}
+*
+{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: 'Roboto', sans-serif;
+    font-weight:400;
+    color:black;
+}
+img
+{
+    max-width:100%;
+}
+a
+{
+    text-decoration:none;
+}
+.wrapper
+{
+    width:100%;
+    background:color white;
+}
+.footer__container
+{
+    width:1440px;
+    height:80px;
+    margin: 0 auto;
+    background-color: var(--primary);
+}
+
+.container
+{
+    width:1440px;
+    margin: 0 auto;
+}
+.sketch_container
+{
+    width:1440px;
+    height:500px;
+    margin: 0 auto;
+}
+.container__section3
+{
+    width:1440px;
+    margin: 0 auto;
+    padding:50px 0;
+}
+.companies
+{
+
+  background-color:var(--bg2);
+}
+
+.shops
+{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+.section3__h3
+{
+    padding:10 0px;
+    font-weight:430;
+    size:30px;
+    letter-spacing:0;
+    color:#666666;
+}
+.section3_p
+{
+    padding-top:10px;
+    font-weight:400;
+    font-size:18px;
+    letter-spacing: 0;
+    color: var(--second);
+    max-width:300px;
+}
+header
+{
+    padding:50px 0;
+}
+header nav
+{
+    float:right;
+    width:50%;
+    
+    
+}
+header nav ul
+{
+    list-style:none;
+    display:flex;
+    justify-content:space-between;
+    font-weight:400px;
+    font-size:20px;
+    color: var(--primary);
+
+
+}
+header nav ul li
+
+{
+    display:inline-block;
+    
+    
+}
+header nav ul li a
+{
+    color: var(--second);
+}
+h1
+{
+    color: var(--primary);
+}
+.sketch
+{
+    padding-block:0px;
+        max-width:1440px;
+        margin-inline:auto;
+}
+.sketch_text
+{
+    font-weight:400;
+    font-size:18px;
+    letter-spacing:0%;
+color: var(--second);
+margin:30px;
+margin-left:0px;
+}
+.sketch--info
+{
+ width:530px;
+ padding-top:70px;
+
+}
+.sketch_text
+{
+    font-weight:400;
+    font-size:18px;
+    max-width:350px;
+}
+.hero
+{
+    position:relative;
+    padding-bottom:100px;
+}
+.hero--info
+{
+ width:530px;
+ padding-top:70px;
+
+}
+.papper_info
+{
+
+    width:351px;
+    padding-top:70px;
+    float:right;
+}
+.papper_info p
+{
+    font-weight:400;
+    font-size:18px;
+    letter-spacing:0%;
+}
+.info_header
+{
+
+
+    font-weight:600;
+    font-size:60px;
+    letter-spacing:0;
+    color: var(--primary);
+}
+.papper_header
+{
+    font-weight:400;
+    font-size:40px;
+    letter-spacing:0;
+    color: var(--primary);
+}
+.hero_text
+{
+    font-weight:400;
+    font-size:18px;
+    letter-spacing:0%;
+color: var(--second);
+margin:30px;
+margin-left:0px;
+}
+.papper_text
+{
+    font-weight:400;
+    font-size:16px;
+    letter-spacing:0%;
+    color: var(--second);
+    margin:30px;
+    margin-left:0px;
+}
+.button
+{
+    margin-top:30px;
+    padding:23.5px 89.5px;
+    display:inline-block;
+     font-family: inherit;
+     font-weight:400;
+     font-size:20px;
+     color: var(--pink);
+     text-decoration:none;
+     background-color:white;
+     border:2px solid #7875FE;
+     transition-delay:0.1s;
+     
+     &:hover{
+          opacity:0.9;
+     }
+    }
+.hero img{
+    position:absolute;
+    top:-120px;
+    right:0;
+    margin-top:200px;
+    
+}
+.sketch__img{
+   margin-top:-270git initpx;
+   margin-left:700px;
+    
+}
+.section2
+{
+    background-color:var(--bg2);
+}
+.results__container
+{
+  margin: 0 auto;
+  max-width:1440px;
+   
+}
+
+.result-card
+{
+   padding:60px 0;
+    display:flex;
+    font-weight:400;
+    font-size:18px;
+    color:var(--second);
+    
+  
+}
+.card-number
+{
+
+    margin-top:30px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    
+}
+.cards_align
+{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:200px;
+    
+}
+.papper_container
+{
+    margin: 0 auto;
+    max-width:1440px;
+}
+.companies
+    {
+        padding-block:100px;
+        max-width:1440px;
+        margin-inline:auto;
+
+
+    }
+    .companies__list
+    {
+        display:flex;
+        justify-content:space-between;
+        align-items:center;
+        list-style:none;
+    }
+.second_section
+{
+    background-color:#EBEBEB;
+}
+.logo
+{
+    display:flex;
+    align-items:center;
+    margin-left:30px;
+
+
+}
+
+.footer__container
+{
+    display:flex;
+    justify-content:space-between;
+}
+.logos
+{
+    margin-right:50px;
+    margin-top:30px;
+}
+
+
